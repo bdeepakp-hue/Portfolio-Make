@@ -8,12 +8,12 @@ body.tn { background: var(--tn-bg); color: var(--tn-body); font-family: "Geist",
 .tn-title { margin: 0; font-family: "Geist", sans-serif; font-size: clamp(32px, 4.4vw, 48px); font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; color: var(--tn-ink); }
 .tn-h3 { margin: 0 0 12px; font-family: "Geist", sans-serif; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; color: var(--tn-ink); }
 .tn-h3-lg { font-size: 26px; }
-.tn-lead { margin: 0 0 20px; font-size: 19px; line-height: 1.7; color: var(--tn-muted); }
+.tn-lead { margin: 0 0 20px; font-size: 16px; line-height: 1.7; color: var(--tn-muted); }
 .tn-lead.tn-sm { font-size: 16px; line-height: 1.65; margin-bottom: 16px; }
-.tn-intro { max-width: 420px; margin: 4px 0 0; font-size: 18px; line-height: 1.6; color: var(--tn-muted); }
-.tn-prose p, .tn-card p, .tn-part p, .tn-steps p, .tn-plan p { font-size: 17px; line-height: 1.75; color: var(--tn-body); margin: 0 0 14px; }
+.tn-intro { max-width: 420px; margin: 4px 0 0; font-size: 16px; line-height: 1.6; color: var(--tn-muted); }
+.tn-prose p, .tn-card p, .tn-part p, .tn-steps p, .tn-plan p { font-size: 16px; line-height: 1.75; color: var(--tn-body); margin: 0 0 14px; }
 .tn-list { margin: 0; padding-left: 22px; }
-.tn-list li { margin: 0 0 10px; padding-left: 4px; font-size: 17px; line-height: 1.65; color: var(--tn-body); }
+.tn-list li { margin: 0 0 10px; padding-left: 4px; font-size: 16px; line-height: 1.65; color: var(--tn-body); }
 .tn-list li::marker { color: var(--tn-accent); }
 
 /* Hero */
@@ -64,10 +64,10 @@ body.tn { background: var(--tn-bg); color: var(--tn-body); font-family: "Geist",
 .tn-persona-n { margin: 0 0 4px; font-family: "Geist", sans-serif; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tn-accent); }
 .tn-persona-head .tn-h3 { margin: 0; }
 .tn-persona-meta { margin: 4px 0 0; font-size: 15px; color: var(--tn-muted); }
-.tn-persona-bio { margin: 24px 0 0; font-size: 17px; line-height: 1.75; color: var(--tn-body); }
+.tn-persona-bio { margin: 24px 0 0; font-size: 16px; line-height: 1.75; color: var(--tn-body); }
 .tn-persona-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--tn-border); }
 .tn-persona-grid h4 { margin: 0 0 12px; font-family: "Geist", sans-serif; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--tn-muted); }
-.tn-persona-grid .tn-list li { font-size: 15px; }
+.tn-persona-grid .tn-list li { font-size: 16px; }
 
 /* Team */
 .tn-team { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; }
@@ -78,11 +78,11 @@ body.tn { background: var(--tn-bg); color: var(--tn-body); font-family: "Geist",
 /* Process steps / plan */
 .tn-steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; list-style: none; margin: 0; padding: 0; }
 .tn-steps > li { padding: 28px 24px; background: #fff; border: 1px solid var(--tn-border); border-radius: 24px; box-shadow: 0 1px 3px rgba(20, 22, 40, 0.06); }
-.tn-steps p { font-size: 15px; line-height: 1.65; margin: 0; }
+.tn-steps p { font-size: 16px; line-height: 1.65; margin: 0; }
 .tn-step-n { display: inline-block; margin-bottom: 14px; padding: 6px 12px; font-family: "Geist", sans-serif; font-size: 13px; color: var(--tn-accent); background: var(--tn-accent-soft); border-radius: 999px; }
 .tn-plan { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; list-style: none; margin: 0 0 8px; padding: 0; }
 .tn-plan li { padding: 24px; background: #fff; border: 1px solid var(--tn-border); border-radius: 20px; }
-.tn-plan p { font-size: 15px; margin: 0; }
+.tn-plan p { font-size: 16px; margin: 0; }
 
 /* Stats */
 .tn-stats { display: flex; flex-wrap: wrap; gap: 20px 48px; list-style: none; margin: 0 0 32px; padding: 0; }
@@ -137,7 +137,7 @@ body.tn { background: var(--tn-bg); color: var(--tn-body); font-family: "Geist",
 .tn-brand img { max-width: 360px; margin-left: auto; border-radius: 24px; }
 .tn-persona-skills { margin-top: 20px; }
 .tn-steps .tn-list { padding-left: 18px; }
-.tn-steps .tn-list li { font-size: 14.5px; margin-bottom: 6px; line-height: 1.5; }
+.tn-steps .tn-list li { font-size: 16px; margin-bottom: 6px; line-height: 1.5; }
 @media (max-width: 991px) { .tn-gallery, .tn-cards3 { grid-template-columns: 1fr; } .tn-brand img { margin: 0 auto; } }
 .tn-hero-grid > * { min-width: 0; } .tn-hero-title { overflow-wrap: anywhere; }
 .tn-stats.tn-stats-wide { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 24px; }
